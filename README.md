@@ -380,19 +380,19 @@ The project includes three interactive Power BI dashboard pages designed to anal
 
 This dashboard provides an overall overview of customer reviews, sentiment distribution, product ratings, and review trends over time.
 
-![Product Review Analysis Dashboard](screenshots/Page 1-Overview.png)
+![Product Review Analysis Dashboard](screenshots/Overview.png)
 
 ### Dashboard 2: Customer Feedback Insights
 
 This dashboard analyzes customer satisfaction, products with the most positive and negative reviews, review length distribution, and detailed customer feedback.
 
-![Customer Feedback Insights Dashboard](screenshots/Page 2-Customer Feedback.png)
+![Customer Feedback Insights Dashboard](screenshots/Customer_Feedback.png)
 
 ### Dashboard 3: Sentiment Analysis & Insights
 
 This dashboard focuses on product-level sentiment analysis, potential product risks, sentiment distribution by year, and interactive filtering.
 
-![Sentiment Analysis and Insights Dashboard](screenshots/Page 3-Sentiment Analysis.png)
+![Sentiment Analysis and Insights Dashboard](screenshots/Sentiment_Analysis.png)
 
 ## Future Improvements
 
