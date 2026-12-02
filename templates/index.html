@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Review Sentiment Analysis</title>
+
+    <!-- Connect the external CSS stylesheet -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <main class="container">
+
+        <!-- Application header -->
+        <header class="header">
+            <div class="icon">✦</div>
+
+            <h1>Product Review Analysis</h1>
+
+            <p class="subtitle">
+                Discover the sentiment behind every review
+                using Machine Learning and NLP.
+            </p>
+        </header>
+
+        <!-- Review submission form -->
+        <form method="POST">
+
+            <label for="review">Your Product Review</label>
+
+            <textarea
+                id="review"
+                name="review"
+                placeholder="Write or paste your product review here..."
+                rows="5"
+            >{{ review }}</textarea>
+
+            <button type="submit">Analyze Sentiment →</button>
+
+        </form>
+
+        <!-- Display validation errors -->
+        {% if error %}
+            <p class="error-message" role="alert">{{ error }}</p>
+        {% endif %}
+
+        <!-- Display sentiment prediction -->
+        {% if sentiment %}
+            <section class="result" aria-live="polite">
+
+                <h2>Predicted Sentiment</h2>
+
+                <span class="sentiment {{ sentiment|lower }}">
+                    {{ sentiment }}
+                </span>
+
+                <!-- Display model confidence -->
+                {% if confidence is not none %}
+                    <p class="confidence">
+                        Model Confidence:
+                        <strong>{{ confidence }}%</strong>
+                    </p>
+                {% endif %}
+
+            </section>
+        {% endif %}
+
+        <!-- Application footer -->
+        <footer class="footer">
+            Powered by NLP &amp; Machine Learning
+        </footer>
+
+    </main>
+</body>
+</html>
